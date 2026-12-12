@@ -1,0 +1,181 @@
+{
+ "id": 3,
+ "chapter": 1,
+ "name": "Old Habits",
+ "bg": "ch1_alley_dusk",
+ "size": [
+  800,
+  270
+ ],
+ "style": "brick",
+ "objective": "Open the door from the rooftop ledge.",
+ "tone": [
+  150,
+  150,
+  178
+ ],
+ "sky": [
+  [
+   34,
+   28,
+   70
+  ],
+  [
+   150,
+   90,
+   112
+  ]
+ ],
+ "weather": "rain",
+ "ambient": {
+  "rain": 0.9,
+  "traffic": 0.35
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   800,
+   32
+  ],
+  [
+   90,
+   198,
+   56,
+   10
+  ],
+  [
+   170,
+   160,
+   56,
+   10
+  ],
+  [
+   250,
+   122,
+   72,
+   10
+  ]
+ ],
+ "oneways": [],
+ "plates": [
+  {
+   "id": "p1",
+   "x": 270,
+   "y": 122,
+   "w": 24
+  }
+ ],
+ "doors": [
+  {
+   "id": "d1",
+   "x": 560,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "p1"
+   ],
+   "mode": "all",
+   "latch": false,
+   "style": "door"
+  }
+ ],
+ "bridges": [],
+ "elevators": [],
+ "eswitches": [],
+ "switches": [],
+ "murals": [],
+ "hazards": [],
+ "collectibles": [
+  {
+   "id": "c3",
+   "x": 198,
+   "y": 160,
+   "kind": "sticker",
+   "lore": "c3"
+  }
+ ],
+ "notes": [],
+ "props": [
+  {
+   "kind": "lamp",
+   "x": 40,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bin",
+   "x": 400,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "lamp",
+   "x": 520,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "crate",
+   "x": 650,
+   "y": 238,
+   "front": false
+  }
+ ],
+ "graffiti": [
+  {
+   "id": "g3_kite",
+   "art": "tag_kite_small",
+   "x": 520,
+   "y": 100,
+   "reveal": {
+    "type": "always"
+   }
+  }
+ ],
+ "triggers": [],
+ "tips": [
+  {
+   "x0": 0,
+   "x1": 330,
+   "text": "Echoes can climb too. Record the climb."
+  }
+ ],
+ "figures": [],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "coll:c3"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_3",
+ "exit": {
+  "x": 760,
+  "y": 238,
+  "needs": []
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "id": 14,
+ "chapter": 3,
+ "name": "11:47",
+ "bg": "ch3_subway_lit",
+ "size": [
+  960,
+  270
+ ],
+ "style": "tile",
+ "objective": "Three Echoes, one narrow window.",
+ "tone": [
+  120,
+  128,
+  158
+ ],
+ "sky": [
+  [
+   8,
+   10,
+   26
+  ],
+  [
+   34,
+   30,
+   66
+  ]
+ ],
+ "weather": "none",
+ "ambient": {
+  "hum": 0.5,
+  "train": 0.35,
+  "drip": 0.5
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   720,
+   32
+  ],
+  [
+   800,
+   238,
+   160,
+   32
+  ]
+ ],
+ "oneways": [],
+ "plates": [
+  {
+   "id": "p1",
+   "x": 140,
+   "y": 238,
+   "w": 24
+  },
+  {
+   "id": "p2",
+   "x": 340,
+   "y": 238,
+   "w": 24
+  }
+ ],
+ "doors": [
+  {
+   "id": "d1",
+   "x": 250,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "p1"
+   ],
+   "mode": "all",
+   "latch": false,
+   "style": "door"
+  },
+  {
+   "id": "d2",
+   "x": 450,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "p2"
+   ],
+   "mode": "all",
+   "latch": false,
+   "style": "door"
+  }
+ ],
+ "bridges": [
+  {
+   "id": "b1",
+   "x": 720,
+   "y": 238,
+   "w": 80,
+   "needs": [
+    "e1"
+   ],
+   "time": 0
+  }
+ ],
+ "elevators": [],
+ "eswitches": [
+  {
+   "id": "e1",
+   "x": 520,
+   "y": 238,
+   "time": 1.7
+  }
+ ],
+ "switches": [],
+ "murals": [],
+ "hazards": [],
+ "collectibles": [
+  {
+   "id": "c14",
+   "x": 860,
+   "y": 238,
+   "kind": "fragment",
+   "lore": "c14"
+  }
+ ],
+ "notes": [],
+ "props": [
+  {
+   "kind": "clock",
+   "x": 600,
+   "y": 150,
+   "front": false
+  },
+  {
+   "kind": "lamp",
+   "x": 80,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bench",
+   "x": 190,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bin",
+   "x": 400,
+   "y": 238,
+   "front": false
+  }
+ ],
+ "graffiti": [
+  {
+   "id": "g14_1147",
+   "art": "msg_1147",
+   "x": 540,
+   "y": 80,
+   "reveal": {
+    "type": "always"
+   },
+   "lore": "g14_1147"
+  }
+ ],
+ "triggers": [],
+ "tips": [
+  {
+   "x0": 0,
+   "x1": 500,
+   "text": "Hold two doors open, then time the last panel."
+  }
+ ],
+ "figures": [
+  {
+   "npc": "paolo",
+   "x": 600,
+   "y": 238,
+   "x1": 660,
+   "speed": 22
+  },
+  {
+   "npc": "mika",
+   "x": 880,
+   "y": 238,
+   "facing": -1
+  }
+ ],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p2"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "eswitch:e1"
+  ],
+  [
+   "wait",
+   75
+  ],
+  [
+   "e"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "coll:c14"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_14",
+ "outro": "outro_14",
+ "exit": {
+  "x": 920,
+  "y": 238,
+  "needs": []
+ }
+}

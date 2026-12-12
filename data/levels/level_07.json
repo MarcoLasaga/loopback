@@ -1,0 +1,202 @@
+{
+ "id": 7,
+ "chapter": 2,
+ "name": "Three Shadows",
+ "bg": "ch2_graffiti_wall",
+ "size": [
+  960,
+  270
+ ],
+ "style": "brick",
+ "objective": "Fill all three marks at once.",
+ "tone": [
+  176,
+  176,
+  190
+ ],
+ "sky": [
+  [
+   60,
+   90,
+   130
+  ],
+  [
+   190,
+   170,
+   160
+  ]
+ ],
+ "weather": "none",
+ "ambient": {
+  "wind": 0.7,
+  "traffic": 0.25
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   960,
+   32
+  ]
+ ],
+ "oneways": [],
+ "plates": [],
+ "doors": [
+  {
+   "id": "d1",
+   "x": 620,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "m1"
+   ],
+   "mode": "all",
+   "latch": true,
+   "style": "door"
+  }
+ ],
+ "bridges": [],
+ "elevators": [],
+ "eswitches": [],
+ "switches": [],
+ "murals": [
+  {
+   "id": "m1",
+   "zones": [
+    [
+     330,
+     238,
+     24
+    ],
+    [
+     390,
+     238,
+     24
+    ],
+    [
+     450,
+     238,
+     24
+    ]
+   ],
+   "art": "mural_three",
+   "art_rev": "mural_three_rev",
+   "x": 340,
+   "y": 120,
+   "latch": true
+  }
+ ],
+ "hazards": [],
+ "collectibles": [
+  {
+   "id": "c7",
+   "x": 820,
+   "y": 238,
+   "kind": "photo",
+   "lore": "c7"
+  }
+ ],
+ "notes": [],
+ "props": [
+  {
+   "kind": "lamp",
+   "x": 60,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bin",
+   "x": 250,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "lamp",
+   "x": 560,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "crate",
+   "x": 760,
+   "y": 238,
+   "front": false
+  }
+ ],
+ "graffiti": [],
+ "triggers": [
+  {
+   "x": 600,
+   "y": 0,
+   "w": 40,
+   "h": 238,
+   "dialogue": "outro_7",
+   "once": true
+  }
+ ],
+ "tips": [
+  {
+   "x0": 0,
+   "x1": 320,
+   "text": "Three marks, three bodies. Echoes count."
+  }
+ ],
+ "figures": [],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "zone:m1:0"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "zone:m1:1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "zone:m1:2"
+  ],
+  [
+   "wait",
+   30
+  ],
+  [
+   "to",
+   "coll:c7"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "exit": {
+  "x": 900,
+  "y": 238,
+  "needs": []
+ }
+}

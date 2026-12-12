@@ -1,0 +1,200 @@
+{
+ "id": 1,
+ "chapter": 1,
+ "name": "Back in Lowline",
+ "bg": "ch1_alley_dusk",
+ "size": [
+  720,
+  270
+ ],
+ "style": "concrete",
+ "objective": "Make your way to the exit.",
+ "tone": [
+  150,
+  150,
+  178
+ ],
+ "sky": [
+  [
+   34,
+   28,
+   70
+  ],
+  [
+   150,
+   90,
+   112
+  ]
+ ],
+ "weather": "rain",
+ "ambient": {
+  "rain": 0.9,
+  "traffic": 0.35
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   480,
+   32
+  ],
+  [
+   512,
+   238,
+   208,
+   32
+  ],
+  [
+   208,
+   222,
+   32,
+   16
+  ],
+  [
+   352,
+   206,
+   40,
+   32
+  ]
+ ],
+ "oneways": [],
+ "plates": [],
+ "doors": [],
+ "bridges": [],
+ "elevators": [],
+ "eswitches": [],
+ "switches": [],
+ "murals": [],
+ "hazards": [],
+ "collectibles": [
+  {
+   "id": "c1",
+   "x": 372,
+   "y": 206,
+   "kind": "photo",
+   "lore": "c1"
+  }
+ ],
+ "notes": [
+  {
+   "id": "n1_bench",
+   "x": 120,
+   "y": 238,
+   "prop": "bench",
+   "lore": "n1_bench"
+  }
+ ],
+ "props": [
+  {
+   "kind": "lamp",
+   "x": 60,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bin",
+   "x": 150,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "crate",
+   "x": 270,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "lamp",
+   "x": 600,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bin",
+   "x": 640,
+   "y": 238,
+   "front": false
+  }
+ ],
+ "graffiti": [
+  {
+   "id": "g1_kite",
+   "art": "tag_kite",
+   "x": 300,
+   "y": 160,
+   "reveal": {
+    "type": "always"
+   },
+   "lore": "g1_kite"
+  },
+  {
+   "id": "g1_low",
+   "art": "piece_lowline",
+   "x": 70,
+   "y": 120,
+   "reveal": {
+    "type": "always"
+   }
+  },
+  {
+   "id": "g1_late",
+   "art": "msg_late",
+   "x": 470,
+   "y": 130,
+   "reveal": {
+    "type": "always",
+    "faded": 60
+   }
+  }
+ ],
+ "triggers": [
+  {
+   "x": 285,
+   "y": 0,
+   "w": 40,
+   "h": 238,
+   "dialogue": "kite_1",
+   "once": true
+  }
+ ],
+ "tips": [
+  {
+   "x0": 0,
+   "x1": 190,
+   "text": "{left} / {right}  move      {jump}  jump (hold for height)"
+  },
+  {
+   "x0": 190,
+   "x1": 460,
+   "text": "Jump onto crates.  {interact}  inspect things."
+  },
+  {
+   "x0": 460,
+   "x1": 720,
+   "text": "Mind the gap."
+  }
+ ],
+ "figures": [],
+ "plan": [
+  [
+   "to",
+   "coll:c1"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_1",
+ "outro": "outro_1",
+ "exit": {
+  "x": 680,
+  "y": 238,
+  "needs": []
+ }
+}

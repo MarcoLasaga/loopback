@@ -1,0 +1,169 @@
+{
+ "id": 2,
+ "chapter": 1,
+ "name": "The Shortcut",
+ "bg": "ch1_diner",
+ "size": [
+  720,
+  270
+ ],
+ "style": "concrete",
+ "objective": "Get through the sealed door.",
+ "tone": [
+  150,
+  150,
+  178
+ ],
+ "sky": [
+  [
+   34,
+   28,
+   70
+  ],
+  [
+   150,
+   90,
+   112
+  ]
+ ],
+ "weather": "rain",
+ "ambient": {
+  "rain": 0.9,
+  "traffic": 0.35
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   720,
+   32
+  ]
+ ],
+ "oneways": [],
+ "plates": [
+  {
+   "id": "p1",
+   "x": 200,
+   "y": 238,
+   "w": 24
+  }
+ ],
+ "doors": [
+  {
+   "id": "d1",
+   "x": 400,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "p1"
+   ],
+   "mode": "all",
+   "latch": false,
+   "style": "door"
+  }
+ ],
+ "bridges": [],
+ "elevators": [],
+ "eswitches": [],
+ "switches": [],
+ "murals": [],
+ "hazards": [],
+ "collectibles": [
+  {
+   "id": "c2",
+   "x": 140,
+   "y": 238,
+   "kind": "note",
+   "lore": "c2"
+  }
+ ],
+ "notes": [],
+ "props": [
+  {
+   "kind": "lamp",
+   "x": 90,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bin",
+   "x": 330,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "lamp",
+   "x": 560,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "crate",
+   "x": 620,
+   "y": 238,
+   "front": false
+  }
+ ],
+ "graffiti": [
+  {
+   "id": "g2_kite",
+   "art": "piece_kite",
+   "x": 480,
+   "y": 110,
+   "reveal": {
+    "type": "always"
+   }
+  }
+ ],
+ "triggers": [],
+ "tips": [
+  {
+   "x0": 0,
+   "x1": 190,
+   "text": "{record}  start recording.  Walk onto the plate and wait."
+  },
+  {
+   "x0": 190,
+   "x1": 400,
+   "text": "{record} again  ends it. Your Echo repeats the walk and holds the plate."
+  }
+ ],
+ "figures": [],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "coll:c2"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_2",
+ "outro": "outro_2",
+ "exit": {
+  "x": 680,
+  "y": 238,
+  "needs": []
+ }
+}

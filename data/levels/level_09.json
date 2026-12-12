@@ -1,0 +1,192 @@
+{
+ "id": 9,
+ "chapter": 2,
+ "name": "What Was Left Behind",
+ "bg": "ch2_neon_alley",
+ "size": [
+  800,
+  270
+ ],
+ "style": "metal",
+ "objective": "Shut off the sparks.",
+ "tone": [
+  140,
+  140,
+  170
+ ],
+ "sky": [
+  [
+   60,
+   90,
+   130
+  ],
+  [
+   190,
+   170,
+   160
+  ]
+ ],
+ "weather": "none",
+ "ambient": {
+  "wind": 0.7,
+  "traffic": 0.25
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   800,
+   32
+  ],
+  [
+   340,
+   170,
+   140,
+   16
+  ]
+ ],
+ "oneways": [],
+ "plates": [
+  {
+   "id": "p1",
+   "x": 140,
+   "y": 238,
+   "w": 24
+  }
+ ],
+ "doors": [
+  {
+   "id": "d1",
+   "x": 640,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "s1"
+   ],
+   "mode": "all",
+   "latch": false,
+   "style": "gate"
+  }
+ ],
+ "bridges": [],
+ "elevators": [],
+ "eswitches": [],
+ "switches": [
+  {
+   "id": "s1",
+   "x": 540,
+   "y": 238
+  }
+ ],
+ "murals": [],
+ "hazards": [
+  {
+   "id": "h1",
+   "x": 360,
+   "y": 222,
+   "w": 96,
+   "h": 16,
+   "off_when": [
+    "p1"
+   ],
+   "style": "spark"
+  }
+ ],
+ "collectibles": [
+  {
+   "id": "c9",
+   "x": 590,
+   "y": 238,
+   "kind": "item",
+   "lore": "c9"
+  }
+ ],
+ "notes": [
+  {
+   "id": "n9_shop",
+   "x": 220,
+   "y": 238,
+   "prop": "vending",
+   "lore": "n9_shop"
+  }
+ ],
+ "props": [
+  {
+   "kind": "lamp",
+   "x": 80,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bin",
+   "x": 300,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "lamp",
+   "x": 600,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "crate",
+   "x": 700,
+   "y": 238,
+   "front": false
+  }
+ ],
+ "graffiti": [],
+ "triggers": [],
+ "tips": [
+  {
+   "x0": 0,
+   "x1": 330,
+   "text": "Echoes hold plates. Levers ({interact}) are for you alone."
+  }
+ ],
+ "figures": [],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "switch:s1"
+  ],
+  [
+   "e"
+  ],
+  [
+   "to",
+   "coll:c9"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_9",
+ "exit": {
+  "x": 740,
+  "y": 238,
+  "needs": []
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "id": 15,
+ "chapter": 3,
+ "name": "No One Remembers",
+ "bg": "ch3_station_street",
+ "size": [
+  960,
+  270
+ ],
+ "style": "concrete",
+ "objective": "Stand in all three marks.",
+ "tone": [
+  130,
+  130,
+  160
+ ],
+ "sky": [
+  [
+   12,
+   12,
+   36
+  ],
+  [
+   60,
+   40,
+   90
+  ]
+ ],
+ "weather": "none",
+ "ambient": {
+  "hum": 0.5,
+  "drip": 0.6
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   960,
+   32
+  ],
+  [
+   360,
+   198,
+   64,
+   10
+  ],
+  [
+   450,
+   160,
+   64,
+   10
+  ]
+ ],
+ "oneways": [],
+ "plates": [],
+ "doors": [
+  {
+   "id": "d1",
+   "x": 700,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "m15"
+   ],
+   "mode": "all",
+   "latch": true,
+   "style": "door"
+  }
+ ],
+ "bridges": [],
+ "elevators": [],
+ "eswitches": [],
+ "switches": [],
+ "murals": [
+  {
+   "id": "m15",
+   "zones": [
+    [
+     300,
+     238,
+     24
+    ],
+    [
+     380,
+     198,
+     24
+    ],
+    [
+     470,
+     160,
+     24
+    ]
+   ],
+   "art": "mural_three",
+   "art_rev": "mural_three_rev",
+   "x": 600,
+   "y": 120,
+   "latch": true
+  }
+ ],
+ "hazards": [],
+ "collectibles": [
+  {
+   "id": "c15",
+   "x": 800,
+   "y": 238,
+   "kind": "photo",
+   "lore": "c15"
+  }
+ ],
+ "notes": [],
+ "props": [
+  {
+   "kind": "lamp",
+   "x": 60,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bin",
+   "x": 180,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "lamp",
+   "x": 560,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bench",
+   "x": 820,
+   "y": 238,
+   "front": false
+  }
+ ],
+ "graffiti": [
+  {
+   "id": "g15_dla",
+   "art": "msg_dontlookaway",
+   "x": 120,
+   "y": 100,
+   "reveal": {
+    "type": "echo_near",
+    "radius": 100
+   },
+   "lore": "g15_dla",
+   "under": "layer_old"
+  }
+ ],
+ "triggers": [
+  {
+   "x": 220,
+   "y": 0,
+   "w": 60,
+   "h": 238,
+   "dialogue": "rae_1",
+   "once": true
+  },
+  {
+   "x": 720,
+   "y": 0,
+   "w": 40,
+   "h": 238,
+   "dialogue": "outro_15",
+   "once": true
+  }
+ ],
+ "tips": [],
+ "figures": [
+  {
+   "npc": "rae",
+   "x": 240,
+   "y": 238
+  }
+ ],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "zone:m15:0"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "zone:m15:1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "zone:m15:2"
+  ],
+  [
+   "wait",
+   30
+  ],
+  [
+   "to",
+   "coll:c15"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_15",
+ "exit": {
+  "x": 900,
+  "y": 238,
+  "needs": []
+ }
+}

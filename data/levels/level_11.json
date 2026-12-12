@@ -1,0 +1,215 @@
+{
+ "id": 11,
+ "chapter": 3,
+ "name": "Last Game",
+ "bg": "ch3_night_wall",
+ "size": [
+  960,
+  270
+ ],
+ "style": "concrete",
+ "objective": "Time the light bridge.",
+ "tone": [
+  120,
+  128,
+  158
+ ],
+ "sky": [
+  [
+   8,
+   10,
+   26
+  ],
+  [
+   34,
+   30,
+   66
+  ]
+ ],
+ "weather": "none",
+ "ambient": {
+  "hum": 0.5,
+  "drip": 0.6
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   620,
+   32
+  ],
+  [
+   700,
+   238,
+   260,
+   32
+  ]
+ ],
+ "oneways": [],
+ "plates": [
+  {
+   "id": "p1",
+   "x": 140,
+   "y": 238,
+   "w": 24
+  }
+ ],
+ "doors": [
+  {
+   "id": "d1",
+   "x": 300,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "p1"
+   ],
+   "mode": "all",
+   "latch": false,
+   "style": "door"
+  }
+ ],
+ "bridges": [
+  {
+   "id": "b1",
+   "x": 620,
+   "y": 238,
+   "w": 80,
+   "needs": [
+    "e1"
+   ],
+   "time": 0
+  }
+ ],
+ "elevators": [],
+ "eswitches": [
+  {
+   "id": "e1",
+   "x": 420,
+   "y": 238,
+   "time": 1.8
+  }
+ ],
+ "switches": [],
+ "murals": [],
+ "hazards": [],
+ "collectibles": [
+  {
+   "id": "c11",
+   "x": 760,
+   "y": 238,
+   "kind": "photo",
+   "lore": "c11"
+  }
+ ],
+ "notes": [],
+ "props": [
+  {
+   "kind": "hoop",
+   "x": 150,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "lamp",
+   "x": 360,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "hoop",
+   "x": 780,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bench",
+   "x": 520,
+   "y": 238,
+   "front": false
+  }
+ ],
+ "graffiti": [],
+ "triggers": [
+  {
+   "x": 780,
+   "y": 0,
+   "w": 80,
+   "h": 238,
+   "dialogue": "paolo_1",
+   "once": true
+  }
+ ],
+ "tips": [
+  {
+   "x0": 0,
+   "x1": 300,
+   "text": "The panel's glow lasts under two seconds."
+  },
+  {
+   "x0": 300,
+   "x1": 620,
+   "text": "A ghost can press it while you wait at the gap."
+  }
+ ],
+ "figures": [
+  {
+   "npc": "paolo",
+   "x": 840,
+   "y": 238,
+   "facing": -1
+  }
+ ],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "eswitch:e1"
+  ],
+  [
+   "wait",
+   80
+  ],
+  [
+   "e"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "coll:c11"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_11",
+ "exit": {
+  "x": 920,
+  "y": 238,
+  "needs": []
+ }
+}

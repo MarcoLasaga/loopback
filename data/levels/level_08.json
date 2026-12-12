@@ -1,0 +1,189 @@
+{
+ "id": 8,
+ "chapter": 2,
+ "name": "The Rooftop Signal",
+ "bg": "ch1_rooftop",
+ "size": [
+  960,
+  270
+ ],
+ "style": "roof",
+ "objective": "Power the lift (plate), ride it up, cross the roofs.",
+ "tone": [
+  150,
+  150,
+  190
+ ],
+ "sky": [
+  [
+   18,
+   20,
+   52
+  ],
+  [
+   120,
+   70,
+   100
+  ]
+ ],
+ "weather": "none",
+ "ambient": {
+  "wind": 0.7,
+  "traffic": 0.25
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   300,
+   32
+  ],
+  [
+   300,
+   262,
+   36,
+   8
+  ],
+  [
+   336,
+   118,
+   184,
+   152
+  ],
+  [
+   572,
+   150,
+   200,
+   120
+  ],
+  [
+   610,
+   110,
+   60,
+   10
+  ],
+  [
+   820,
+   150,
+   140,
+   120
+  ]
+ ],
+ "oneways": [],
+ "plates": [
+  {
+   "id": "p1",
+   "x": 140,
+   "y": 238,
+   "w": 24
+  }
+ ],
+ "doors": [],
+ "bridges": [],
+ "elevators": [
+  {
+   "id": "el1",
+   "x": 300,
+   "y0": 238,
+   "y1": 118,
+   "w": 36,
+   "needs": [
+    "p1"
+   ]
+  }
+ ],
+ "eswitches": [],
+ "switches": [],
+ "murals": [],
+ "hazards": [],
+ "collectibles": [
+  {
+   "id": "c8",
+   "x": 640,
+   "y": 110,
+   "kind": "note",
+   "lore": "c8"
+  }
+ ],
+ "notes": [],
+ "props": [
+  {
+   "kind": "lamp",
+   "x": 60,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "ac",
+   "x": 400,
+   "y": 118,
+   "front": false
+  },
+  {
+   "kind": "ac",
+   "x": 700,
+   "y": 150,
+   "front": false
+  }
+ ],
+ "graffiti": [
+  {
+   "id": "g8_iseeyou",
+   "art": "msg_iseeyou",
+   "x": 350,
+   "y": 50,
+   "reveal": {
+    "type": "needs",
+    "ids": [
+     "p1"
+    ],
+    "latch": true
+   },
+   "lore": "g8_iseeyou"
+  }
+ ],
+ "triggers": [],
+ "tips": [
+  {
+   "x0": 0,
+   "x1": 290,
+   "text": "A held plate powers the lift."
+  }
+ ],
+ "figures": [],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "coll:c8"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_8",
+ "exit": {
+  "x": 920,
+  "y": 150,
+  "needs": []
+ }
+}

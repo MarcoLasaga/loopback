@@ -1,0 +1,226 @@
+{
+ "id": 12,
+ "chapter": 3,
+ "name": "The Closed Store",
+ "bg": "ch1_diner",
+ "size": [
+  960,
+  270
+ ],
+ "style": "metal",
+ "objective": "Three plates. Three Echoes.",
+ "tone": [
+  120,
+  126,
+  160
+ ],
+ "sky": [
+  [
+   8,
+   10,
+   26
+  ],
+  [
+   34,
+   30,
+   66
+  ]
+ ],
+ "weather": "none",
+ "ambient": {
+  "hum": 0.5,
+  "drip": 0.6
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   960,
+   32
+  ]
+ ],
+ "oneways": [
+  [
+   210,
+   198,
+   70
+  ],
+  [
+   300,
+   160,
+   60
+  ],
+  [
+   380,
+   122,
+   70
+  ]
+ ],
+ "plates": [
+  {
+   "id": "p1",
+   "x": 140,
+   "y": 238,
+   "w": 24
+  },
+  {
+   "id": "p2",
+   "x": 235,
+   "y": 198,
+   "w": 24
+  },
+  {
+   "id": "p3",
+   "x": 405,
+   "y": 122,
+   "w": 24
+  }
+ ],
+ "doors": [
+  {
+   "id": "d1",
+   "x": 620,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "p1",
+    "p2",
+    "p3"
+   ],
+   "mode": "all",
+   "latch": false,
+   "style": "door"
+  }
+ ],
+ "bridges": [],
+ "elevators": [],
+ "eswitches": [],
+ "switches": [],
+ "murals": [],
+ "hazards": [],
+ "collectibles": [
+  {
+   "id": "c12",
+   "x": 330,
+   "y": 160,
+   "kind": "note",
+   "lore": "c12"
+  }
+ ],
+ "notes": [],
+ "props": [
+  {
+   "kind": "vending",
+   "x": 60,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "lamp",
+   "x": 560,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bin",
+   "x": 700,
+   "y": 238,
+   "front": false
+  }
+ ],
+ "graffiti": [
+  {
+   "id": "g12_open",
+   "art": "old_skate",
+   "x": 700,
+   "y": 120,
+   "reveal": {
+    "type": "player_near",
+    "radius": 60
+   },
+   "lore": "g12_open"
+  }
+ ],
+ "triggers": [
+  {
+   "x": 740,
+   "y": 0,
+   "w": 80,
+   "h": 238,
+   "dialogue": "mika_1",
+   "once": true
+  }
+ ],
+ "tips": [],
+ "figures": [
+  {
+   "npc": "mika",
+   "x": 780,
+   "y": 238
+  }
+ ],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p2"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p3"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "coll:c12"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_12",
+ "exit": {
+  "x": 900,
+  "y": 238,
+  "needs": []
+ }
+}

@@ -1,0 +1,605 @@
+{
+ "dialogue": {
+  "intro_1": [
+   {
+    "who": "NICO",
+    "text": "Four years. Lowline got smaller while I was gone. Or I got bigger."
+   },
+   {
+    "who": "NICO",
+    "text": "Last week a postcard showed up. No stamp. A kite with a looping tail. Two words: COME BACK."
+   },
+   {
+    "who": "NICO",
+    "text": "Juno's mark. So. Here I am."
+   }
+  ],
+  "kite_1": [
+   {
+    "who": "NICO",
+    "text": "That's her tag. The yellow is still tacky."
+   },
+   {
+    "who": "NICO",
+    "text": "Four years. It shouldn't even be here."
+   }
+  ],
+  "outro_1": [
+   {
+    "who": "NICO",
+    "text": "Somebody just ran past the far end of the alley. Green beanie."
+   },
+   {
+    "who": "NICO",
+    "text": "...That was my beanie."
+   },
+   {
+    "who": "NICO",
+    "text": "Okay. Weird. Walking faster."
+   }
+  ],
+  "intro_2": [
+   {
+    "who": "NICO",
+    "text": "Sealed door. A pressure plate in the floor and nothing heavy enough to hold it."
+   },
+   {
+    "who": "NICO",
+    "text": "My head is ticking. Like a metronome. Press R, move, press R again."
+   }
+  ],
+  "outro_2": [
+   {
+    "who": "NICO",
+    "text": "I just watched myself cross the street and hold a door open. For me."
+   },
+   {
+    "who": "NICO",
+    "text": "Juno. What did you do to this place?"
+   }
+  ],
+  "intro_3": [
+   {
+    "who": "NICO",
+    "text": "Old habits. I used to climb here every night just to be above everything."
+   }
+  ],
+  "intro_5": [
+   {
+    "who": "NICO",
+    "text": "Two plates. Two of me. I can count that high."
+   }
+  ],
+  "outro_5": [
+   {
+    "who": "JUNO",
+    "text": "You're early. Or late. Hard to tell in here."
+   },
+   {
+    "who": "NICO",
+    "text": "Juno?"
+   },
+   {
+    "who": "NICO",
+    "text": "...Just rain."
+   },
+   {
+    "who": "NICO",
+    "text": "She knew I'd come. She knew WHEN."
+   }
+  ],
+  "intro_6": [
+   {
+    "who": "NICO",
+    "text": "Layers. Rae always said a wall remembers everything, you just have to paint over the right thing."
+   },
+   {
+    "who": "NICO",
+    "text": "That panel only stays lit for a few seconds. A ghost of me could get there first."
+   }
+  ],
+  "outro_7": [
+   {
+    "who": "NICO",
+    "text": "THREE OF US. Juno, me... and whoever has been walking behind me."
+   },
+   {
+    "who": "NICO",
+    "text": "I've had company this whole time."
+   }
+  ],
+  "intro_8": [
+   {
+    "who": "NICO",
+    "text": "The old signal lamp. Two blinks, pause, two blinks. 'I'm here.'"
+   },
+   {
+    "who": "NICO",
+    "text": "She taught me that on this roof. I forgot. She didn't."
+   }
+  ],
+  "intro_9": [
+   {
+    "who": "NICO",
+    "text": "Mika's uncle's shop. Sparks all over the floor. Somebody left the power on for four years."
+   },
+   {
+    "who": "NICO",
+    "text": "And Juno's locker. Number nine."
+   }
+  ],
+  "intro_10": [
+   {
+    "who": "NICO",
+    "text": "EXIT, with an arrow. In Juno's handwriting."
+   },
+   {
+    "who": "NICO",
+    "text": "Last time she drew an arrow she was wrong on purpose. Messages that arrive before the events... she's writing from somewhere later."
+   }
+  ],
+  "outro_10": [
+   {
+    "who": "JUNO",
+    "text": "I keep getting the order wrong. Sorry. You weren't supposed to see the first draft."
+   },
+   {
+    "who": "NICO",
+    "text": "Juno, where are you?"
+   },
+   {
+    "who": "JUNO",
+    "text": "Platform 2. 11:47. Same as always."
+   }
+  ],
+  "intro_11": [
+   {
+    "who": "NICO",
+    "text": "The Last Game. Twenty-one, nineteen. P hit the shot at 11:30. The scoreboard hasn't moved since."
+   }
+  ],
+  "paolo_1": [
+   {
+    "who": "P",
+    "text": "Yo. Nico? Thought you took the last train."
+   },
+   {
+    "who": "NICO",
+    "text": "Paolo?"
+   },
+   {
+    "who": "P",
+    "text": "I keep missing the same shot. Twenty-one, nineteen. You'd think I'd learn."
+   },
+   {
+    "who": "NICO",
+    "text": "Where's Juno?"
+   },
+   {
+    "who": "P",
+    "text": "...Who?"
+   }
+  ],
+  "intro_12": [
+   {
+    "who": "NICO",
+    "text": "Mika's shop. Door's locked, lights are on. Three registers, three buttons."
+   }
+  ],
+  "mika_1": [
+   {
+    "who": "MIKA",
+    "text": "We close at midnight. Always."
+   },
+   {
+    "who": "NICO",
+    "text": "Mika, it's been four years."
+   },
+   {
+    "who": "MIKA",
+    "text": "It's 11:41. It's always 11:41. Do you want a coffee?"
+   }
+  ],
+  "intro_13": [
+   {
+    "who": "NICO",
+    "text": "Platform 2. The rail's still live."
+   },
+   {
+    "who": "NICO",
+    "text": "Fits. Last train out, 11:47. The one I took. The one she missed."
+   }
+  ],
+  "intro_14": [
+   {
+    "who": "NICO",
+    "text": "11:47. The big clock is wet. Everything down here is stuck in one minute."
+   },
+   {
+    "who": "JUNO",
+    "text": "Hi. I'm out of time to explain. Keep walking."
+   }
+  ],
+  "outro_14": [
+   {
+    "who": "NICO",
+    "text": "I remember the platform. I remember the fight."
+   },
+   {
+    "who": "NICO",
+    "text": "I said, 'I'm not waiting for you to paint another wall.' She said, 'Then don't wait. Just come back.'"
+   },
+   {
+    "who": "NICO",
+    "text": "And I got on the train. I left. And it has been 11:47 ever since."
+   }
+  ],
+  "intro_15": [
+   {
+    "who": "NICO",
+    "text": "Nobody remembers me. Or her. I've asked the same neighbours the same question all night."
+   }
+  ],
+  "rae_1": [
+   {
+    "who": "RAE",
+    "text": "A writer named Juno? Honey, I'd remember that."
+   },
+   {
+    "who": "RAE",
+    "text": "...Wouldn't I?"
+   }
+  ],
+  "outro_15": [
+   {
+    "who": "RAE",
+    "text": "There's a wall past the tunnel. I painted a kite on it once. I don't remember why."
+   },
+   {
+    "who": "NICO",
+    "text": "That's the one."
+   }
+  ],
+  "intro_16": [
+   {
+    "who": "NICO",
+    "text": "The other side of the tunnel. The graffiti faces me now."
+   },
+   {
+    "who": "NICO",
+    "text": "She painted these from over here. For me."
+   }
+  ],
+  "intro_17": [
+   {
+    "who": "NICO",
+    "text": "Familiar faces. Everyone I left behind, looping. They're not frozen. They're waiting."
+   }
+  ],
+  "tonton_1": [
+   {
+    "who": "TONTON",
+    "text": "mmf. mm-mmf."
+   },
+   {
+    "who": "NICO",
+    "text": "...Yeah. Me too, buddy."
+   }
+  ],
+  "mika_2": [
+   {
+    "who": "MIKA",
+    "text": "You're letting the door close, Nico."
+   },
+   {
+    "who": "NICO",
+    "text": "I know. I'm trying."
+   }
+  ],
+  "intro_18": [
+   {
+    "who": "NICO",
+    "text": "Every previous step. The Echoes aren't tricks. They're every version of me that should have stayed."
+   }
+  ],
+  "intro_19": [
+   {
+    "who": "NICO",
+    "text": "The Last Wall. Two figures. One of them finished. The other one is mine, and it's still blank."
+   },
+   {
+    "who": "NICO",
+    "text": "Three of me, and one of her. Everyone I was that night."
+   }
+  ],
+  "outro_19": [
+   {
+    "who": "JUNO",
+    "text": "Come on. One more door."
+   }
+  ],
+  "intro_20": [
+   {
+    "who": "NICO",
+    "text": "Her room. Exactly the way she left it. The clock on the wall says 11:47."
+   },
+   {
+    "who": "JUNO",
+    "text": "Took you long enough."
+   }
+  ],
+  "final_1": [
+   {
+    "who": "NICO",
+    "text": "Juno."
+   },
+   {
+    "who": "JUNO",
+    "text": "You're late."
+   },
+   {
+    "who": "NICO",
+    "text": "I'm back."
+   },
+   {
+    "who": "JUNO",
+    "text": "...That's different."
+   }
+  ]
+ },
+ "lore": {
+  "g1_kite": {
+   "title": "KITE TAG",
+   "kind": "graffiti",
+   "text": "A kite with a looping tail. Juno's mark. The yellow is still tacky, and it shouldn't be: she hasn't been seen in Lowline in four years."
+  },
+  "n1_bench": {
+   "title": "Bench Carvings",
+   "kind": "note",
+   "text": "Initials under years of gum: N+J. R+P. 'MIKA WAS HERE.' Someone scratched a fresh line over them last night: STILL WAITING."
+  },
+  "c1": {
+   "title": "Water Tower, Summer",
+   "kind": "photo",
+   "text": "Two kids on a roof. One in a green beanie, one in a yellow hoodie holding a kite string. On the back, in marker: NICO + JUNO. NEVER LEAVE. - J"
+  },
+  "c2": {
+   "title": "Circled Timetable",
+   "kind": "note",
+   "text": "LAST TRAIN OUT OF LOWLINE: 11:47 PM. Someone circled it in yellow marker. Underneath: 'don't take it.'"
+  },
+  "g6_under": {
+   "title": "RAE + P",
+   "kind": "graffiti",
+   "text": "Paint on paint. Under Juno's kite is an old couple tag: RAE + P. Rae taught Juno to hold a can. First rule of the wall: say something true."
+  },
+  "c3": {
+   "title": "Kite Sticker",
+   "kind": "sticker",
+   "text": "Juno printed these at the copy shop. Lampposts. Mailboxes. Your backpack, without asking. 'If you lose me,' she said, 'follow the kites.'"
+  },
+  "c4": {
+   "title": "Spray Can Cap",
+   "kind": "item",
+   "text": "A yellow cap chewed smooth on one side. Juno chewed these when she was thinking. Which was always."
+  },
+  "g5_notyet": {
+   "title": "NOT YET",
+   "kind": "graffiti",
+   "text": "Fresh cyan paint, visible only when a ghost of you walks past. Whoever wrote it knew you would be standing here before you did."
+  },
+  "c5": {
+   "title": "Mika's Receipt",
+   "kind": "note",
+   "text": "Three iced coffees and one yellow marker. 11:41 PM. On the back, in Mika's writing: 'she said she'd be five minutes.'"
+  },
+  "m1": {
+   "title": "THREE OF US",
+   "kind": "graffiti",
+   "text": "Three shadows beside a figure in yellow. Now that they're lit, you notice all three are wearing your beanie."
+  },
+  "c7": {
+   "title": "Three on a Roof",
+   "kind": "photo",
+   "text": "Juno, Nico, and a blur at the edge of the frame. Juno wrote underneath: 'the third one is always in the way. I'm keeping him.'"
+  },
+  "c8": {
+   "title": "Signal Log",
+   "kind": "note",
+   "text": "Two blinks, pause, two blinks: I'M HERE. Juno's code from the water tower. She added a line: 'if you see it, I'm still alive. Probably.'"
+  },
+  "g8_iseeyou": {
+   "title": "I SEE YOU",
+   "kind": "graffiti",
+   "text": "Painted across the water tower. The paint dried in the shape of someone who stood exactly where you are standing."
+  },
+  "c9": {
+   "title": "Locker Nine",
+   "kind": "item",
+   "text": "Inside: half a sketch of a train, a kite, and a clock stopped at 11:47. In block letters: I KEEP GETTING IT WRONG."
+  },
+  "n9_shop": {
+   "title": "Mika's Shelf",
+   "kind": "note",
+   "text": "A shoebox of receipts, every one stamped 11:41. Mika's uncle taped a note to the register: 'DON'T RESET THE CLOCK. SHE'S COMING BACK.'"
+  },
+  "c10": {
+   "title": "COMBACK",
+   "kind": "sticker",
+   "text": "A sticker with a deliberate typo: one word, no space. Juno's joke: she never planned on you leaving."
+  },
+  "g10_late": {
+   "title": "YOU'RE LATE",
+   "kind": "graffiti",
+   "text": "A message that is dated tomorrow, in Juno's hand. Underneath, someone else wrote 'we know' in marker."
+  },
+  "c11": {
+   "title": "Last Game, 21-19",
+   "kind": "photo",
+   "text": "P at the line. Rae on the bench with a sketchbook. Juno in the corner of the frame, laughing, kite in one hand. The court clock says 11:30."
+  },
+  "c12": {
+   "title": "Mika's Ledger",
+   "kind": "note",
+   "text": "'Juno bought a full set of paint. Said it was the last wall she'd ever need. Left her kite here to hold her spot.'"
+  },
+  "g12_open": {
+   "title": "OPEN 24H",
+   "kind": "graffiti",
+   "text": "A neon OPEN sign hand-painted over the shutter. It has been lit for four years straight."
+  },
+  "c13": {
+   "title": "Platform 2",
+   "kind": "sticker",
+   "text": "Stuck to the rail: PLATFORM 2 - 11:47. The ride out of Lowline that night wasn't a bus. It was the last train."
+  },
+  "c14": {
+   "title": "Memory Fragment: Clock",
+   "kind": "fragment",
+   "text": "The clock face is wet. 11:47. The hands don't move. Behind you, footsteps repeat. Yours."
+  },
+  "g14_1147": {
+   "title": "11:47",
+   "kind": "graffiti",
+   "text": "Big red numbers, over and over, layered like tree rings. Someone has been repainting this minute for a very long time."
+  },
+  "c15": {
+   "title": "Missing Poster",
+   "kind": "photo",
+   "text": "MISSING - JUNO R. Last seen painting near Platform 2. 'If found, tell her she's late.' It's in your handwriting. You don't remember writing it."
+  },
+  "g15_dla": {
+   "title": "DON'T LOOK AWAY",
+   "kind": "graffiti",
+   "text": "A warning from the future. Under it, older paint: RAE + P. Lowline keeps what it forgets underneath."
+  },
+  "c16": {
+   "title": "The Other Side",
+   "kind": "fragment",
+   "text": "The tunnel's other side mirrors the first. Except here the graffiti faces you. Juno painted it from this side, for you."
+  },
+  "c17": {
+   "title": "Four Keepsakes",
+   "kind": "item",
+   "text": "Paolo's lighter. Mika's keys. Rae's brush. Tonton's pacifier. Lined up on a ledge in order. Everyone is here but you."
+  },
+  "c18": {
+   "title": "Juno's Loop Rules",
+   "kind": "note",
+   "text": "1. It always starts at 11:47. 2. If you walk it alone, you'll miss it. 3. Bring everyone you were that night. Every previous step holds the door."
+  },
+  "c19": {
+   "title": "Sketch: The Last Wall",
+   "kind": "photo",
+   "text": "Two figures, a kite string looped between them. Caption: 'when he comes back, finish this.'"
+  },
+  "c20": {
+   "title": "A Note on the Desk",
+   "kind": "note",
+   "text": "I never left. I just kept the door open. - J.   P.S. The loop isn't a trap, Nico. It's a held door."
+  }
+ },
+ "chapters": {
+  "1": {
+   "title": "FAMILIAR STREETS",
+   "lines": [
+    "Lowline, 10:58 PM. Rain.",
+    "Nothing has changed, except everything."
+   ]
+  },
+  "2": {
+   "title": "PAINTED MEMORIES",
+   "lines": [
+    "Follow the kites.",
+    "They know where you're going before you do."
+   ]
+  },
+  "3": {
+   "title": "AFTER HOURS",
+   "lines": [
+    "11:47 PM.",
+    "Same minute. Same night."
+   ]
+  },
+  "4": {
+   "title": "THE LAST WALL",
+   "lines": [
+    "Every previous step."
+   ]
+  }
+ },
+ "ending": [
+  {
+   "bg": "ch4_bedroom",
+   "lines": [
+    "11:47 PM.",
+    "The train does not leave."
+   ]
+  },
+  {
+   "bg": "ch4_bedroom",
+   "lines": [
+    "JUNO: You came back.",
+    "NICO: I'm sorry I left.",
+    "JUNO: You didn't leave. You just got on the wrong side of the door."
+   ]
+  },
+  {
+   "bg": "ch4_bedroom",
+   "lines": [
+    "Three shadows, one wall, two figures.",
+    "The kite string loops back on itself."
+   ]
+  },
+  {
+   "bg": "ch4_bedroom",
+   "lines": [
+    "11:48 PM.",
+    "Somewhere in Lowline a clock finally moves."
+   ]
+  },
+  {
+   "bg": "ch4_bedroom",
+   "lines": [
+    "Morning smells like paint.",
+    "Two tags on the same wall: a kite, and a green beanie.",
+    "Maybe it was a memory. Maybe it was her.",
+    "In Lowline, it's the same thing."
+   ]
+  }
+ ],
+ "credits": [
+  [
+   "LOOPBACK",
+   ""
+  ],
+  [
+   "Design, code, art processing, level design",
+   "Claude (Anthropic) with the player's character art"
+  ],
+  [
+   "Protagonist and neighbour character art",
+   "Supplied by the player (processed into sprites)"
+  ],
+  [
+   "Environment paintings",
+   "Supplied by the player (reprocessed to pixel backdrops)"
+  ],
+  [
+   "Music and sound",
+   "Procedurally synthesised in Python (numpy)"
+  ],
+  [
+   "Fonts",
+   "Anton, Comic Relief, Archivo Black (OFL); DejaVu Sans Bold"
+  ],
+  [
+   "Made with",
+   "Python, Pygame, Pillow, NumPy"
+  ],
+  [
+   "Thank you for walking it with every previous step.",
+   ""
+  ]
+ ]
+}

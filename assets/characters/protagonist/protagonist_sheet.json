@@ -1,0 +1,103 @@
+{
+ "frame_w": 30,
+ "frame_h": 45,
+ "animations": {
+  "idle": [
+   {
+    "row": 0,
+    "col": 0
+   },
+   {
+    "row": 0,
+    "col": 1
+   },
+   {
+    "row": 0,
+    "col": 2
+   },
+   {
+    "row": 0,
+    "col": 3
+   },
+   {
+    "row": 0,
+    "col": 4
+   }
+  ],
+  "walk": [
+   {
+    "row": 1,
+    "col": 0
+   },
+   {
+    "row": 1,
+    "col": 1
+   },
+   {
+    "row": 1,
+    "col": 2
+   },
+   {
+    "row": 1,
+    "col": 3
+   },
+   {
+    "row": 1,
+    "col": 4
+   }
+  ],
+  "run": [
+   {
+    "row": 2,
+    "col": 0
+   },
+   {
+    "row": 2,
+    "col": 1
+   },
+   {
+    "row": 2,
+    "col": 2
+   },
+   {
+    "row": 2,
+    "col": 3
+   },
+   {
+    "row": 2,
+    "col": 4
+   }
+  ],
+  "jump_start": [
+   {
+    "row": 3,
+    "col": 0
+   }
+  ],
+  "jump_rise": [
+   {
+    "row": 3,
+    "col": 1
+   }
+  ],
+  "jump_apex": [
+   {
+    "row": 3,
+    "col": 2
+   }
+  ],
+  "fall": [
+   {
+    "row": 3,
+    "col": 3
+   }
+  ],
+  "land": [
+   {
+    "row": 3,
+    "col": 4
+   }
+  ]
+ },
+ "scale": 0.2087912087912088
+}

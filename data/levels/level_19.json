@@ -1,0 +1,217 @@
+{
+ "id": 19,
+ "chapter": 4,
+ "name": "The Last Wall",
+ "bg": "ch3_night_wall",
+ "size": [
+  960,
+  270
+ ],
+ "style": "brick",
+ "objective": "Complete the wall.",
+ "tone": [
+  150,
+  146,
+  190
+ ],
+ "sky": [
+  [
+   18,
+   14,
+   44
+  ],
+  [
+   84,
+   52,
+   100
+  ]
+ ],
+ "weather": "none",
+ "ambient": {
+  "wind": 0.6
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   960,
+   32
+  ],
+  [
+   430,
+   198,
+   64,
+   10
+  ],
+  [
+   520,
+   160,
+   64,
+   10
+  ]
+ ],
+ "oneways": [],
+ "plates": [
+  {
+   "id": "p1",
+   "x": 120,
+   "y": 238,
+   "w": 24
+  }
+ ],
+ "doors": [
+  {
+   "id": "g1",
+   "x": 260,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "p1"
+   ],
+   "mode": "all",
+   "latch": false,
+   "style": "gate"
+  },
+  {
+   "id": "d1",
+   "x": 660,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "m19"
+   ],
+   "mode": "all",
+   "latch": true,
+   "style": "door"
+  }
+ ],
+ "bridges": [],
+ "elevators": [],
+ "eswitches": [],
+ "switches": [],
+ "murals": [
+  {
+   "id": "m19",
+   "zones": [
+    [
+     350,
+     238,
+     24
+    ],
+    [
+     440,
+     198,
+     24
+    ],
+    [
+     530,
+     160,
+     24
+    ]
+   ],
+   "art": "mural_last_open",
+   "art_rev": "mural_last_done",
+   "x": 330,
+   "y": 60,
+   "latch": true
+  }
+ ],
+ "hazards": [],
+ "collectibles": [
+  {
+   "id": "c19",
+   "x": 800,
+   "y": 238,
+   "kind": "photo",
+   "lore": "c19"
+  }
+ ],
+ "notes": [],
+ "props": [],
+ "graffiti": [],
+ "triggers": [
+  {
+   "x": 640,
+   "y": 0,
+   "w": 40,
+   "h": 238,
+   "dialogue": "outro_19",
+   "once": true
+  }
+ ],
+ "tips": [],
+ "figures": [],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "zone:m19:0"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "zone:m19:1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "zone:m19:2"
+  ],
+  [
+   "wait",
+   30
+  ],
+  [
+   "to",
+   "coll:c19"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_19",
+ "exit": {
+  "x": 900,
+  "y": 238,
+  "needs": []
+ }
+}

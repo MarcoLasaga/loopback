@@ -1,0 +1,197 @@
+{
+ "id": 13,
+ "chapter": 3,
+ "name": "Below the Tracks",
+ "bg": "ch3_subway_dark",
+ "size": [
+  1100,
+  270
+ ],
+ "style": "tile",
+ "objective": "Kill the current on both rails.",
+ "tone": [
+  130,
+  130,
+  150
+ ],
+ "sky": [
+  [
+   8,
+   10,
+   26
+  ],
+  [
+   34,
+   30,
+   66
+  ]
+ ],
+ "weather": "none",
+ "ambient": {
+  "hum": 0.5,
+  "train": 0.5,
+  "drip": 0.5
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   1100,
+   32
+  ],
+  [
+   60,
+   198,
+   50,
+   10,
+   "metal"
+  ],
+  [
+   130,
+   160,
+   50,
+   10,
+   "metal"
+  ]
+ ],
+ "oneways": [],
+ "plates": [
+  {
+   "id": "p1",
+   "x": 180,
+   "y": 238,
+   "w": 24
+  },
+  {
+   "id": "p2",
+   "x": 580,
+   "y": 238,
+   "w": 24
+  }
+ ],
+ "doors": [],
+ "bridges": [],
+ "elevators": [],
+ "eswitches": [],
+ "switches": [],
+ "murals": [],
+ "hazards": [
+  {
+   "id": "h1",
+   "x": 360,
+   "y": 222,
+   "w": 140,
+   "h": 16,
+   "off_when": [
+    "p1"
+   ],
+   "style": "spark"
+  },
+  {
+   "id": "h2",
+   "x": 700,
+   "y": 222,
+   "w": 110,
+   "h": 16,
+   "off_when": [
+    "p2"
+   ],
+   "style": "spark"
+  }
+ ],
+ "collectibles": [
+  {
+   "id": "c13",
+   "x": 155,
+   "y": 160,
+   "kind": "sticker",
+   "lore": "c13"
+  }
+ ],
+ "notes": [],
+ "props": [
+  {
+   "kind": "bench",
+   "x": 250,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bin",
+   "x": 530,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "lamp",
+   "x": 640,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bench",
+   "x": 900,
+   "y": 238,
+   "front": false
+  }
+ ],
+ "graffiti": [],
+ "triggers": [],
+ "tips": [
+  {
+   "x0": 300,
+   "x1": 560,
+   "text": "Two rails, two plates. Echoes stay put."
+  }
+ ],
+ "figures": [],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p2"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "coll:c13"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_13",
+ "exit": {
+  "x": 1040,
+  "y": 238,
+  "needs": []
+ }
+}

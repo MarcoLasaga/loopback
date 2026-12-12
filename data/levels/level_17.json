@@ -1,0 +1,245 @@
+{
+ "id": 17,
+ "chapter": 4,
+ "name": "Familiar Faces",
+ "bg": "ch3_station_street",
+ "size": [
+  960,
+  270
+ ],
+ "style": "concrete",
+ "objective": "Two doors, three plates.",
+ "tone": [
+  140,
+  134,
+  176
+ ],
+ "sky": [
+  [
+   18,
+   14,
+   44
+  ],
+  [
+   84,
+   52,
+   100
+  ]
+ ],
+ "weather": "none",
+ "ambient": {
+  "wind": 0.6
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   960,
+   32
+  ]
+ ],
+ "oneways": [
+  [
+   400,
+   198,
+   70
+  ]
+ ],
+ "plates": [
+  {
+   "id": "p1",
+   "x": 130,
+   "y": 238,
+   "w": 24
+  },
+  {
+   "id": "p2",
+   "x": 330,
+   "y": 238,
+   "w": 24
+  },
+  {
+   "id": "p3",
+   "x": 440,
+   "y": 198,
+   "w": 24
+  }
+ ],
+ "doors": [
+  {
+   "id": "d1",
+   "x": 260,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "p1"
+   ],
+   "mode": "all",
+   "latch": false,
+   "style": "door"
+  },
+  {
+   "id": "d2",
+   "x": 520,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "p2",
+    "p3"
+   ],
+   "mode": "all",
+   "latch": false,
+   "style": "door"
+  }
+ ],
+ "bridges": [],
+ "elevators": [],
+ "eswitches": [],
+ "switches": [],
+ "murals": [],
+ "hazards": [],
+ "collectibles": [
+  {
+   "id": "c17",
+   "x": 830,
+   "y": 238,
+   "kind": "item",
+   "lore": "c17"
+  }
+ ],
+ "notes": [],
+ "props": [
+  {
+   "kind": "lamp",
+   "x": 60,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bench",
+   "x": 200,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "lamp",
+   "x": 580,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bin",
+   "x": 860,
+   "y": 238,
+   "front": false
+  }
+ ],
+ "graffiti": [],
+ "triggers": [
+  {
+   "x": 150,
+   "y": 0,
+   "w": 60,
+   "h": 238,
+   "dialogue": "mika_2",
+   "once": true
+  },
+  {
+   "x": 760,
+   "y": 0,
+   "w": 60,
+   "h": 238,
+   "dialogue": "tonton_1",
+   "once": true
+  }
+ ],
+ "tips": [],
+ "figures": [
+  {
+   "npc": "mika",
+   "x": 170,
+   "y": 238
+  },
+  {
+   "npc": "paolo",
+   "x": 620,
+   "y": 238
+  },
+  {
+   "npc": "rae",
+   "x": 700,
+   "y": 238
+  },
+  {
+   "npc": "tonton",
+   "x": 790,
+   "y": 238,
+   "facing": -1
+  }
+ ],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p2"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p3"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "coll:c17"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_17",
+ "exit": {
+  "x": 900,
+  "y": 238,
+  "needs": []
+ }
+}

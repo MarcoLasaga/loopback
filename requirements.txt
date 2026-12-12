@@ -1,0 +1,7 @@
+# Runtime
+pygame>=2.5.0
+numpy>=1.24
+# Only needed for the asset/level tools in tools/ (sprite processing, art + audio generation)
+Pillow>=10.0
+# Optional: run the automated tests  ->  pip install pytest
+# Optional: build the .exe          ->  pip install pyinstaller   (build_executable.bat does this for you)

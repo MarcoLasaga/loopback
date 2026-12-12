@@ -1,0 +1,166 @@
+{
+ "id": 6,
+ "chapter": 2,
+ "name": "Under the Paint",
+ "bg": "ch2_graffiti_day",
+ "size": [
+  800,
+  270
+ ],
+ "style": "brick",
+ "objective": "Get through before the door closes.",
+ "tone": [
+  176,
+  176,
+  190
+ ],
+ "sky": [
+  [
+   60,
+   90,
+   130
+  ],
+  [
+   190,
+   170,
+   160
+  ]
+ ],
+ "weather": "none",
+ "ambient": {
+  "wind": 0.7,
+  "traffic": 0.25
+ },
+ "spawn": [
+  40,
+  238
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   238,
+   800,
+   32
+  ]
+ ],
+ "oneways": [],
+ "plates": [],
+ "doors": [
+  {
+   "id": "d1",
+   "x": 520,
+   "y": 158,
+   "w": 16,
+   "h": 80,
+   "needs": [
+    "e1"
+   ],
+   "mode": "all",
+   "latch": false,
+   "style": "door"
+  }
+ ],
+ "bridges": [],
+ "elevators": [],
+ "eswitches": [
+  {
+   "id": "e1",
+   "x": 250,
+   "y": 238,
+   "time": 3.5
+  }
+ ],
+ "switches": [],
+ "murals": [],
+ "hazards": [],
+ "collectibles": [],
+ "notes": [],
+ "props": [
+  {
+   "kind": "lamp",
+   "x": 80,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "poster",
+   "x": 180,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "bin",
+   "x": 400,
+   "y": 238,
+   "front": false
+  },
+  {
+   "kind": "crate",
+   "x": 620,
+   "y": 238,
+   "front": false
+  }
+ ],
+ "graffiti": [
+  {
+   "id": "g6_under",
+   "art": "piece_kite",
+   "x": 330,
+   "y": 118,
+   "reveal": {
+    "type": "echo_near",
+    "radius": 90
+   },
+   "lore": "g6_under",
+   "under": "layer_old"
+  },
+  {
+   "id": "g6_tag",
+   "art": "tag_kite_small",
+   "x": 120,
+   "y": 150,
+   "reveal": {
+    "type": "always"
+   }
+  }
+ ],
+ "triggers": [],
+ "tips": [
+  {
+   "x0": 0,
+   "x1": 400,
+   "text": "Echoes press panels ({interact}) too. This one stays on for only a few seconds."
+  }
+ ],
+ "figures": [],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "eswitch:e1"
+  ],
+  [
+   "wait",
+   120
+  ],
+  [
+   "e"
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "intro": "intro_6",
+ "exit": {
+  "x": 700,
+  "y": 238,
+  "needs": []
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "id": 4,
+ "chapter": 1,
+ "name": "Across the Rooftops",
+ "bg": "ch1_rooftop",
+ "size": [
+  960,
+  270
+ ],
+ "style": "roof",
+ "objective": "Cross the rooftops.",
+ "tone": [
+  150,
+  150,
+  178
+ ],
+ "sky": [
+  [
+   40,
+   34,
+   88
+  ],
+  [
+   230,
+   130,
+   110
+  ]
+ ],
+ "weather": "none",
+ "ambient": {
+  "wind": 0.8
+ },
+ "spawn": [
+  40,
+  200
+ ],
+ "max_echoes": 3,
+ "solids": [
+  [
+   0,
+   200,
+   200,
+   70
+  ],
+  [
+   236,
+   196,
+   150,
+   74
+  ],
+  [
+   424,
+   176,
+   120,
+   94
+  ],
+  [
+   640,
+   176,
+   200,
+   94
+  ],
+  [
+   878,
+   156,
+   82,
+   114
+  ]
+ ],
+ "oneways": [],
+ "plates": [
+  {
+   "id": "p1",
+   "x": 290,
+   "y": 196,
+   "w": 24
+  }
+ ],
+ "doors": [],
+ "bridges": [
+  {
+   "id": "b1",
+   "x": 544,
+   "y": 176,
+   "w": 96,
+   "needs": [
+    "p1"
+   ],
+   "time": 0
+  }
+ ],
+ "elevators": [],
+ "eswitches": [],
+ "switches": [],
+ "murals": [],
+ "hazards": [],
+ "collectibles": [
+  {
+   "id": "c4",
+   "x": 720,
+   "y": 176,
+   "kind": "item",
+   "lore": "c4"
+  }
+ ],
+ "notes": [],
+ "props": [
+  {
+   "kind": "ac",
+   "x": 120,
+   "y": 200,
+   "front": false
+  },
+  {
+   "kind": "ac",
+   "x": 500,
+   "y": 176,
+   "front": false
+  },
+  {
+   "kind": "ac",
+   "x": 780,
+   "y": 176,
+   "front": false
+  }
+ ],
+ "graffiti": [],
+ "triggers": [],
+ "tips": [
+  {
+   "x0": 0,
+   "x1": 400,
+   "text": "The gap is too wide. A held plate raises a light bridge."
+  }
+ ],
+ "figures": [],
+ "plan": [
+  [
+   "R"
+  ],
+  [
+   "to",
+   "plate:p1"
+  ],
+  [
+   "wait",
+   20
+  ],
+  [
+   "R"
+  ],
+  [
+   "to",
+   "coll:c4"
+  ],
+  [
+   "to",
+   "exit"
+  ]
+ ],
+ "exit": {
+  "x": 930,
+  "y": 156,
+  "needs": []
+ }
+}
