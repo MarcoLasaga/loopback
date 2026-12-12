@@ -575,19 +575,19 @@
   ],
   [
    "Design, code, art processing, level design",
-   "Claude (Anthropic) with the player's character art"
+   "Marco Lasaga"
   ],
   [
    "Protagonist and neighbour character art",
-   "Supplied by the player (processed into sprites)"
+   "Marco Lasaga"
   ],
   [
    "Environment paintings",
-   "Supplied by the player (reprocessed to pixel backdrops)"
+   "Marco Lasaga"
   ],
   [
    "Music and sound",
-   "Procedurally synthesised in Python (numpy)"
+   "Marco Lasaga"
   ],
   [
    "Fonts",

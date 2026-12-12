@@ -95,12 +95,12 @@ ENDING = [
 ]
 
 CREDITS = [
- ("LOOPBACK", ""), ("Design, code, art processing, level design", "Claude (Anthropic) with the player's character art"),
- ("Protagonist and neighbour character art", "Supplied by the player (processed into sprites)"),
- ("Environment paintings", "Supplied by the player (reprocessed to pixel backdrops)"),
- ("Music and sound", "Procedurally synthesised in Python (numpy)"),
+ ("LOOPBACK", ""), ("Design, code, art processing, level design", "Marco Lasaga"),
+ ("Protagonist and neighbour character art", "Marco Lasaga"),
+ ("Environment paintings", "Marco Lasaga"),
+ ("Music and sound", "Marco Lasaga"),
  ("Fonts", "Anton, Comic Relief, Archivo Black (OFL); DejaVu Sans Bold"),
- ("Made with", "Python, Pygame, Pillow, NumPy"), ("Thank you for walking it with every previous step.", ""),
+ ("Thank you for walking it with every previous step.", ""),
 ]
 
 
